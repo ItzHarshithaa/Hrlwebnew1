@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> HRLog</title>
+        <link role="icon" href="img/D393.jpg" >
+    </head>
+
+<body bgcolor="lightblue" style="color: black;">
+
+    <center>
+        <style>
+    h1 {
+        margin-bottom: 2px;
+    }
+
+    h5 {
+        margin-top: 2px;
+    }
+</style>
+        <h1>HR Logistics Pvt Ltd </h1> 
+        <h5>Trust and Tranparancy is the our policy</h5>
+    </center>
+    <img src="img/HeadLogo.png" alt=" Logo Image" 
+     style="width:120px; height:auto; 
+                position:absolute; 
+                top:20px; 
+                right:20px;">
+     <img src="img/comp1.png" alt=" Logo Image" 
+     style="width:120px; height:auto; 
+                position:absolute; 
+                top:20px; 
+                left:20px;">
+<P>
+<style>
+    .dropdown {
+        position: relative;
+        display: inline-block;
+        margin-left:10px;
+    }
+
+    .menu-btn {
+        background-color: navy;
+        color: white;
+        padding: 8px 15px;
+        border:none;
+        cursor: pointer;
+        font-size: 14px;
+        text-decoration: none !important;
+    }
+
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        right: 0;
+        background-color:blanchedalmond;
+        min-width: 0;
+        box-shadow: 0px 4px 8px gray;
+        z-index: 1;
+    }
+
+    .dropdown-content a {
+        display: block;
+        color: black;
+        padding: 7px;
+        text-decoration: none;
+    }
+
+    .dropdown-content a:hover {
+        background-color: lightgray;
+    }
+
+    .show {
+        display: block;
+    }
+</style>
+
+<div style="text-align: right;">
+
+    <!-- Home Button-->
+<a href="HRLogistics.html" class="menu-btn">
+    Home
+</a>
+
+    <!-- Company Dropdown -->
+    <div class="dropdown">
+
+        <button class="menu-btn"
+                onclick="showMenu('companyMenu')">
+            Company
+        </button>
+
+        <div id="companyMenu" class="dropdown-content">
+            <a href="HRLogistics.html">Home</a>
+            <a href="HRLogistics.html">About Us</a>
+            <a href="Form.html">Our Services</a>
+            <a href="Join HRL.html">Careers</a>
+            <a href="Table.html">Contact Us</a>
+        </div>
+
+    </div>
+
+    <!-- Services Dropdown -->
+    <div class="dropdown">
+
+        <button class="menu-btn"
+                onclick="showMenu('servicesMenu')">
+            Services
+        </button>
+
+        <div id="servicesMenu" class="dropdown-content">
+            <a href="#">Air & Sea Freight</a>
+            <a href="#">Customs Brokerage</a>
+            <a href="#">Warehouse & Distribution</a>
+            <a href="#">Road Transportation</a>
+            <a href="#">Supply Chain</a>
+        </div>
+
+    </div>
+<!-- Contact US-->
+ <a href="Table.html" class="menu-btn">
+    Contact US
+</a>
+
+<script>
+function showMenu(menuId) {
+
+    // Close all dropdown menus
+    document.querySelectorAll(".dropdown-content")
+        .forEach(menu => {
+            if (menu.id !== menuId) {
+                menu.classList.remove("show");
+            }
+        });
+
+    // Open or close selected menu
+    document.getElementById(menuId)
+        .classList.toggle("show");
+}
+</script>
+
+</P>
+
+    <hr>
+    <P>
+
+<!-- Text paragraph allignment-->
+<style>
+    .paragraph {
+        text-align: justify;
+        line-height: 1.8;
+        font-size: 16px;
+        margin: 15px 0;
+    }
+</style>
+<center>
+<h1> Contact List </h1>
+<table border="1">
+    <tr>
+        <td> Name</td> <td>Department</td><td>Mobile Number</td> <td>Email Id</td> 
+    </tr>
+
+     <tr>
+        <td> Vachamma</td> <td>General Manager</td><td>+ 91 97894 12345</td> <td>vachu121@gmail.com</td> 
+    </tr>
+
+      <tr>
+        <td> Harshithaa</td> <td>Branch Manager</td><td>+ 91 98323 42972</td> <td>Harshitha2342@gmail.com</td> 
+    </tr>
+    
+    <tr>
+        <td> Vidhya shree</td> <td>Sales</td><td>+ 91 98408 22123</td> <td>Vidhya235209@gmail.com</td> 
+    </tr>
+
+    <tr>
+        <td> Rakshithaa</td> <td>Operations</td><td>+ 91 98408 23232</td> <td>Raksihthakdna@gmail.com</td> 
+    </tr>
+    
+    </center>
+    <div style="margin-left: 700px;color: white;">
+<a href="HRLogistics.html"> Home </a> 
+</div>
+
+</table>
