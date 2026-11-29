@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> HRLog</title>
+        <link role="icon" href="img/D393.jpg" >
+    </head>
+
+<body bgcolor="black" style="color: white;">
+
+    <center>
+        <style>
+    h1 {
+        margin-bottom: 2px;
+    }
+
+    h5 {
+        margin-top: 2px;
+    }
+</style>
+        <h1>HR Logistics Pvt Ltd </h1> 
+        <h5>Trust and Tranparancy is the our policy</h5>
+    </center>
+    <img src="img/HeadLogo.png" alt=" Logo Image" 
+     style="width:120px; height:auto; 
+                position:absolute; 
+                top:20px; 
+                right:20px;">
+     <img src="img/comp1.png" alt=" Logo Image" 
+     style="width:120px; height:auto; 
+                position:absolute; 
+                top:20px; 
+                left:20px;">
+<P>
+<style>
+    .dropdown {
+        position: relative;
+        display: inline-block;
+        margin-left:10px;
+    }
+
+    .menu-btn {
+        background-color: navy;
+        color: white;
+        padding: 8px 15px;
+        border:none;
+        cursor: pointer;
+        font-size: 14px;
+        text-decoration: none !important;
+    }
+
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        right: 0;
+        background-color:blanchedalmond;
+        min-width: 0;
+        box-shadow: 0px 4px 8px gray;
+        z-index: 1;
+    }
+
+    .dropdown-content a {
+        display: block;
+        color: black;
+        padding: 7px;
+        text-decoration: none;
+    }
+
+    .dropdown-content a:hover {
+        background-color: lightgray;
+    }
+
+    .show {
+        display: block;
+    }
+</style>
+
+<div style="text-align: right;">
+
+    <!-- Home Button-->
+<a href="HRLogistics.html" class="menu-btn">
+    Home
+</a>
+
+    <!-- Company Dropdown -->
+    <div class="dropdown">
+
+        <button class="menu-btn"
+                onclick="showMenu('companyMenu')">
+            Company
+        </button>
+
+        <div id="companyMenu" class="dropdown-content">
+            <a href="HRLogistics.html">Home</a>
+            <a href="HRLogistics.html">About Us</a>
+            <a href="Form.html">Our Services</a>
+            <a href="Join HRL.html">Careers</a>
+            <a href="Table.html">Contact Us</a>
+        </div>
+
+    </div>
+
+    <!-- Services Dropdown -->
+    <div class="dropdown">
+
+        <button class="menu-btn"
+                onclick="showMenu('servicesMenu')">
+            Services
+        </button>
+
+        <div id="servicesMenu" class="dropdown-content">
+            <a href="#">Air & Sea Freight</a>
+            <a href="#">Customs Brokerage</a>
+            <a href="#">Warehouse & Distribution</a>
+            <a href="#">Road Transportation</a>
+            <a href="#">Supply Chain</a>
+        </div>
+
+    </div>
+<!-- Contact US-->
+ <a href="Table.html" class="menu-btn">
+    Contact US
+</a>
+
+<script>
+function showMenu(menuId) {
+
+    // Close all dropdown menus
+    document.querySelectorAll(".dropdown-content")
+        .forEach(menu => {
+            if (menu.id !== menuId) {
+                menu.classList.remove("show");
+            }
+        });
+
+    // Open or close selected menu
+    document.getElementById(menuId)
+        .classList.toggle("show");
+}
+</script>
+
+</P>
+
+    <hr>
+    <P>
+
+<!-- Text paragraph allignment-->
+<style>
+    .paragraph {
+        text-align: justify;
+        line-height: 1.8;
+        font-size: 16px;
+        margin: 15px 0;
+    }
+</style>
+
+<p class="paragraph">
+Logistics is the planning, execution, and control of moving and storing goods, services, and related information from the point of origin to the point of consumption. It covers day-to-day operations such as inbound and outbound transportation, warehousing, inventory control, packaging, and order fulfillment. By optimizing routes, stock levels, and delivery speed, effective logistics helps businesses lower operating costs, prevent shortages or delays, and meet customer expectations reliably
+    </P>
+
+<style>
+/* Static Gallery Images */
+.gallery-container {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.gallery-container img {
+    width: 33.33%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Certificates Slider */
+.certificate-slider {
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.certificate-container {
+    display: flex;
+    width: max-content;
+    gap: 25px;
+    animation: slideLeft 20s linear infinite;
+}
+
+.certificate-container img {
+    width: 250px;
+    height: 200px;
+    object-fit: contain;
+    padding: 10px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.certificate-slider:hover .certificate-container {
+    animation-play-state: paused;
+}
+
+/* Right to Left Animation */
+@keyframes slideLeft {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+</style>
+
+<!-- Static Gallery -->
+<div class="gallery-container">
+    <img src="img/images8.jpeg">
+    <img src="img/images5.jpeg">
+    <img src="img/images7.jpeg">
+</div>
+
+<hr>
+
+<!-- Moving Certificates -->
+<center>
+    <h1>Certificates</h1>
+</center>
+
+<div class="certificate-slider">
+    <div class="certificate-container">
+
+        <img src="img/AEO.jpeg" alt="AEO">
+        <img src="img/Amtoi.png" alt="AMTOI">
+        <img src="img/fiata.png" alt="FIATA">
+        <img src="img/iata.png" alt="IATA">
+        <img src="img/mto.jpeg" alt="MTO">
+        <img src="img/wca.png" alt="WCA">
+
+        <!-- Duplicate for continuous scrolling -->
+        <img src="img/AEO.jpeg" alt="AEO">
+        <img src="img/Amtoi.png" alt="AMTOI">
+        <img src="img/fiata.png" alt="FIATA">
+        <img src="img/iata.png" alt="IATA">
+        <img src="img/mto.jpeg" alt="MTO">
+        <img src="img/wca.png" alt="WCA">
+
+    </div>
+</div>
+<hr>
+<center>
+    <h2> Our Milestones</h2>
+    </center>
+    <style>
+    .paragraph {
+        text-align: justify;
+        line-height: 1.8;
+        font-size: 16px;
+        margin: 15px 0;
+    }
+</style>
+
+<p class="paragraph">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum expedita vero incidunt voluptatem ipsa atque totam non praesentium facilis! Ullam doloribus necessitatibus odit dolorem nisi blanditiis veniam enim inventore itaque, laborum modi dignissimos? Vero voluptatem debitis sed rem repellendus, cum ullam dolorem placeat et eum facilis quisquam maxime voluptas qui.</P>
+    </center>
+<hr>
+<center>
+    <center>
+    <h2> Projects Pictures</h2>
+    </center>
+    <img src="img/logo.jpeg">
+    <h1>
+        <a href="https://icegate.gov.in"> Useful Link </a>
+    <hr>
+    </h1>
+    <h2> Client Feedback </h2>
+    <P> Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum expedita vero incidunt voluptatem ipsa atque totam non praesentium facilis! Ullam doloribus necessitatibus odit dolorem nisi blanditiis veniam enim inventore itaque, laborum modi dignissimos? Vero voluptatem debitis sed rem repellendus, cum ullam dolorem placeat et eum facilis quisquam maxime voluptas qui.</P>
+
+</center>
+<hr>
+<center>
+<h1> Contact</h1>
+<h2>+91 98765 43210  |  Email : harshi2rakshi@gmail.com</h2>
+<p> No.7,Anna Nagar, Chennai : 600 001</p>
+
+
+</center>
+
+
+</body>
+
+</html>
